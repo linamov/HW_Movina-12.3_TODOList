@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My TODO List</title>
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(135deg, #e0e7ff, #f0fff4);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding-top: 60px;
+        color: #333;
+    }
+
+    .todo-container {
+        background: white;
+        padding: 30px 40px;
+        border-radius: 16px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        width: 400px;
+        text-align: center;
+    }
+
+    h1 {
+        color: #5e17eb;
+        margin-bottom: 20px;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    .input-group {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+        flex: 1;
+        padding: 10px;
+        font-size: 16px;
+        border: 2px solid #c4b5fd;
+        border-radius: 8px;
+        outline: none;
+        transition: border-color 0.3s;
+    }
+
+    input[type="text"]:focus {
+        border-color: #5e17eb;
+    }
+
+    #addTaskBtn {
+        background-color: #5e17eb;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        font-weight: 600;
+    }
+
+    #addTaskBtn:hover {
+        background-color: #7c3aed;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    li {
+        background: #f9fafb;
+        margin: 8px 0;
+        padding: 10px 15px;
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    li:hover {
+        background-color: #ede9fe;
+        transform: scale(1.02);
+    }
+
+    li button {
+        background-color: #ef4444;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        padding: 5px 10px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background-color 0.3s;
+    }
+
+    li button:hover {
+        background-color: #f87171;
+    }
+</style>
+</head>
+<body>
+
+<div class="todo-container">
+    <h1>My TODO List</h1>
+
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Enter new task...">
+        <button id="addTaskBtn">Add</button>
+    </div>
+
+    <ul id="taskList">
+        <li>Task 1 <button>Delete</button></li>
+        <li>Task 2 <button>Delete</button></li>
+        <li>Task 3 <button>Delete</button></li>
+    </ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
